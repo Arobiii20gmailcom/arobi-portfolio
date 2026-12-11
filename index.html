@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arobi Akter | Portfolio</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        body { background-color: #f8fafc; color: #1e293b; line-height: 1.6; }
+        
+        /* Navbar */
+        nav { display: flex; justify-content: space-between; align-items: center; padding: 20px 10%; background: #ffffff; box-shadow: 0 2px 10px rgba(0,0,0,0.05); position: sticky; top: 0; z-index: 100; }
+        .logo { font-size: 1.5rem; font-weight: bold; color: #2563eb; }
+        nav ul { display: flex; list-style: none; gap: 25px; }
+        nav a { text-decoration: none; color: #334155; font-weight: 500; transition: 0.3s; }
+        nav a:hover { color: #2563eb; }
+
+        /* Hero Section */
+        .hero { text-align: center; padding: 80px 10%; background: linear-gradient(135deg, #eff6ff 0%, #ffffff 100%); }
+        .badge { background: #dbeafe; color: #1d4ed8; padding: 5px 15px; border-radius: 20px; font-size: 0.85rem; font-weight: bold; }
+        .hero h1 { font-size: 2.8rem; margin: 15px 0; color: #0f172a; }
+        .hero p { max-width: 600px; margin: 0 auto 30px; color: #475569; font-size: 1.1rem; }
+        .btn { display: inline-block; padding: 12px 25px; border-radius: 8px; text-decoration: none; font-weight: 600; margin: 5px; transition: 0.3s; }
+        .btn-primary { background: #2563eb; color: #fff; }
+        .btn-primary:hover { background: #1d4ed8; }
+        .btn-secondary { border: 2px solid #2563eb; color: #2563eb; }
+        .btn-secondary:hover { background: #eff6ff; }
+
+        /* Sections */
+        section { padding: 60px 10%; }
+        h2 { text-align: center; font-size: 2rem; margin-bottom: 10px; color: #0f172a; }
+        .subtitle { text-align: center; color: #64748b; margin-bottom: 40px; }
+
+        /* About & Profile Photo */
+        .about-card { background: #fff; padding: 35px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); max-width: 800px; margin: auto; text-align: center; }
+        .profile-img {
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #2563eb;
+            margin: 0 auto 15px;
+            display: block;
+            box-shadow: 0 4px 10px rgba(37, 99, 235, 0.2);
+        }
+
+        /* Skills */
+        .skills-grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 15px; max-width: 800px; margin: auto; }
+        .skill-tag { background: #ffffff; border: 1px solid #e2e8f0; padding: 10px 20px; border-radius: 8px; font-weight: 600; color: #334155; box-shadow: 0 2px 5px rgba(0,0,0,0.03); }
+
+        /* Projects */
+        .projects-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px; }
+        .project-card { background: #fff; padding: 25px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); border-top: 4px solid #2563eb; }
+        .project-tag { font-size: 0.75rem; font-weight: bold; color: #2563eb; letter-spacing: 1px; }
+        .project-card h3 { margin: 10px 0; color: #0f172a; }
+        .project-card p { color: #475569; font-size: 0.95rem; }
+
+        /* Contact & Footer */
+        .contact { text-align: center; background: #eff6ff; border-radius: 12px; padding: 50px 20px; }
+        .contact a { color: #2563eb; text-decoration: none; font-weight: 600; }
+        .contact a:hover { text-decoration: underline; }
+        footer { text-align: center; padding: 20px; color: #64748b; font-size: 0.9rem; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">AROBI AKTER.</div>
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="hero">
+        <span class="badge">SOFTWARE ENGINEERING STUDENT</span>
+        <h1>Hello, I'm Arobi Akter.</h1>
+        <p>I'm a Software Engineering student at Daffodil International University. I enjoy learning new technologies, building useful projects, and turning ideas into simple digital solutions.</p>
+        <a href="#projects" class="btn btn-primary">Explore My Work</a>
+        <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+    </div>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p class="subtitle">A little introduction</p>
+        <div class="about-card">
+            <!-- আপনার ছবির ফাইলের নাম profile.jpg না হয়ে অন্য কিছু হলে নিচের src="..." অংশে সেটি লিখুন -->
+            <img src="profile.jpg" alt="Arobi Akter" class="profile-img">
+            <h3>Arobi Akter</h3>
+            <p><strong>BSc in Software Engineering</strong> | Daffodil International University</p><br>
+            <p>I'm an enthusiastic Software Engineering student who is developing skills in programming, web development, and software design. I value continuous learning, teamwork, and practical experience. My goal is to grow as a technology professional and contribute to meaningful projects.</p>
+        </div>
+    </section>
+
+    <section id="skills">
+        <h2>My Skills</h2>
+        <p class="subtitle">Technologies and areas I'm learning and practicing</p>
+        <div class="skills-grid">
+            <div class="skill-tag">C Programming</div>
+            <div class="skill-tag">Java</div>
+            <div class="skill-tag">HTML</div>
+            <div class="skill-tag">CSS</div>
+            <div class="skill-tag">JavaScript</div>
+            <div class="skill-tag">Data Structures</div>
+            <div class="skill-tag">Database / MySQL</div>
+            <div class="skill-tag">Software Design</div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>Featured Projects</h2>
+        <p class="subtitle">Selected academic and practice projects</p>
+        <div class="projects-grid">
+            <div class="project-card">
+                <span class="project-tag">CAPSTONE PROJECT</span>
+                <h3>Smart Health Tracker App</h3>
+                <p>A concept for helping users track health-related information and build healthier daily habits.</p>
+            </div>
+            <div class="project-card">
+                <span class="project-tag">C PROGRAMMING</span>
+                <h3>Employee Management System</h3>
+                <p>A system concept for organizing employee records and managing basic employee information.</p>
+            </div>
+            <div class="project-card">
+                <span class="project-tag">WEB DEVELOPMENT</span>
+                <h3>Food Ordering Website</h3>
+                <p>A simple food-ordering website concept featuring food items and an easy browsing experience.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="contact">
+            <h2>Let's Connect</h2>
+            <p class="subtitle">I'm open to learning opportunities, collaborations, and connecting with people in tech.</p>
+            <!-- নিচের লিংক ও ইমেইলগুলো আপনার নিজের তথ্য দিয়ে পরিবর্তন করে নিন -->
+            <p>
+                <strong>Email:</strong> <a href="arobi0049@gmail.com"></a> | 
+      | 
+                <strong>GitHub:</strong> <a href="https://github.com/Arobiii20gmailcom" target="_blank">GitHub Profile</a>
+            </p>
+        </div>
+    </section>
+
+    <footer>
+        © 2026 Arobi Akter · Personal Portfolio
+    </footer>
+
+</body>
+</html>
